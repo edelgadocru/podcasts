@@ -5014,15 +5014,15 @@
   },
   "6b08caa0f64e3b00074e0a7d": {
    "id": "6b08caa0f64e3b00074e0a7d",
-   "title": "La Brújula 27/11/2026 Especial debate a cuatro entre Sánchez, Colau, Feijóo y Abascal",
+   "title": "La Brújula 26/11/2026 Especial debate a cuatro entre Sánchez, Colau, Feijóo y Abascal",
    "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
-   "pubDate": "2026-11-27T00:11:12.000Z",
+   "pubDate": "2026-11-26T22:36:12.000Z",
    "duration": "05:24:39",
    "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/11/27/B26DF689-49F2-4CE6-8665-8DB3F2B29291/B26DF689-49F2-4CE6-8665-8DB3F2B29291.mp3&audioId=6b08caa0f64e3b00074e0a7d&dist=generic",
    "type": "audio/mpeg",
    "length": 308930240,
    "image": "https://image.ondacero.es/clipping/cmsimages01/2026/11/27/2D05C443-2569-4562-AD19-970ECEC4F892/brujula-27112026-especial-debate-cuatro-sanchez-colau-feijoo-abascal_default.jpg",
-   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-27112026-especial-debate-cuatro-sanchez-colau-feijoo-abascal_202611276b08caa0f64e3b00074e0a7d.html"
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-26112026-especial-debate-cuatro-sanchez-colau-feijoo-abascal_202611266b08caa0f64e3b00074e0a7d.html"
   },
   "6b089a07f64e3b00074e0a0a": {
    "id": "6b089a07f64e3b00074e0a0a",
@@ -5311,6 +5311,54 @@
    "length": 12266120,
    "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/31/F8C059C4-4AE6-4327-B162-1ADCDCDAC889/portada-marta-garcia-aller_default.jpg",
    "link": "https://www.ondacero.es/podcast/programas/la-brujula/portada-marta-garcia-aller/portada-marta-garcia-aller-como-ser-espana-pedro-sanchez-psoe_202611306b0dbf87e9f5b4000745d4f0.html"
+  },
+  "6b0e013de9f5b4000745d567": {
+   "id": "6b0e013de9f5b4000745d567",
+   "title": "Canciones económicas: 'El cheque' de Kiko Veneno",
+   "description": "El profesor Rodríguez Braun esta vez nos presenta en su sección musical de La Brújula de la Economía, 'El cheque' de Kiko Veneno.",
+   "pubDate": "2026-11-30T23:05:33.000Z",
+   "duration": "00:05:51",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/01/790EB692-2743-4241-80D8-820A58D58D26/790EB692-2743-4241-80D8-820A58D58D26.mp3&audioId=6b0e013de9f5b4000745d567&dist=generic",
+   "type": "audio/mpeg",
+   "length": 5560463,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/12/01/638BA715-5E8D-4B0B-8465-8886A9C87CF7/canciones-economicas_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/canciones-economicas/canciones-economicas-cheque-kiko-veneno_202612016b0e013de9f5b4000745d567.html"
+  },
+  "6b0dfe82f058440007c2d8f3": {
+   "id": "6b0dfe82f058440007c2d8f3",
+   "title": "La tertulia de la Brújula con Marta García Aller: La derecha gana las elecciones y Pedro Sánchez dimite",
+   "description": "David Jiménez Torres, Pilar Gómez y Ángel Villarino debaten sobre la actualidad política.",
+   "pubDate": "2026-11-30T22:53:54.000Z",
+   "duration": "01:18:44",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/11/30/8BCDC713-A9A0-471C-912A-6BEA8A94A763/8BCDC713-A9A0-471C-912A-6BEA8A94A763.mp3&audioId=6b0dfe82f058440007c2d8f3&dist=generic",
+   "type": "audio/mpeg",
+   "length": 74916221,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/11/30/4B24A941-2656-4177-B234-1AC96C9CF416/presidente-gobierno-funciones-secretario-general-psoe-pedro-sanchez-anuncio-que-dimite-como-lider-partido-socialista-psoe_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/portada-marta-garcia-aller/tertulia-brujula-marta-garcia-aller-derecha-gana-elecciones-pedro-sanchez-dimite_202611306b0dfe82f058440007c2d8f3.html"
+  },
+  "6b0dfcb8f058440007c2d8ee": {
+   "id": "6b0dfcb8f058440007c2d8ee",
+   "title": "La Brújula de la Economía: La reacción de la bolsa ante el triunfo de la derecha",
+   "description": "Macarena Muñoz, Carlos Rodríguez Braun y Pablo Rodríguez Suanzes analizan la actualidad económica del día.",
+   "pubDate": "2026-11-30T22:46:15.000Z",
+   "duration": "00:52:35",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/11/30/4C0141F5-7756-436B-8968-AD7A69BC8DCC/4C0141F5-7756-436B-8968-AD7A69BC8DCC.mp3&audioId=6b0dfcb8f058440007c2d8ee&dist=generic",
+   "type": "audio/mpeg",
+   "length": 50037015,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/11/30/2A6E579D-4CF1-4439-8953-047D55E77216/presidente-alberto-nunez-feijoo-celebra-resultados-electorales-este-domingo-sede-partido-madrid_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-economia/brujula-economia-reaccion-bolsa-triunfo-derecha_202611306b0dfcb8f058440007c2d8ee.html"
+  },
+  "6b0dfb69a937fc4381917c3f": {
+   "id": "6b0dfb69a937fc4381917c3f",
+   "title": "La Brújula 30/11/2026",
+   "description": "Escucha el programa completo de 'La Brújula' de Onda Cero. Toda la actualidad informativa de la mano de Marta García Aller y los colaboradores habituales.",
+   "pubDate": "2026-11-30T18:00:00.000Z",
+   "duration": "03:48:30",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/11/30/ED20E860-628A-4A2F-972F-858E4501FE62/ED20E860-628A-4A2F-972F-858E4501FE62.mp3&audioId=6b0dfb69a937fc4381917c3f&dist=generic",
+   "type": "audio/mpeg",
+   "length": 217440953,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/27/337C330E-1EEC-4E88-9A79-6204213AA956/ocp-marta-garcia-aller-brujula_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-30112026_202611306b0dfb69a937fc4381917c3f.html"
   }
  }
 }
