@@ -3538,6 +3538,8 @@
    "link": "https://www.ivoox.com/da-destino-arrakis-14x06-festival-internacional-cine-audios-mp3_rf_184284502_1.html"
   },
   "https://www.ivoox.com/184756050": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/184756050",
    "title": "[DA] Destino Arrakis 14x07: Las mejores películas de terror de 2026",
    "description": "Julio Vallejo, Dani, David y Ricar hacen un rspevtacular recorrido por las películas de terror de 2026. Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
@@ -3547,9 +3549,7 @@
    "type": "audio/mpeg",
    "length": 113030461,
    "image": "https://static-2.ivoox.com/audios/1/6/0/3/16038aff727cefd3cc6092128b44d6da_XXL.jpg",
-   "link": "https://www.ivoox.com/da-destino-arrakis-14x07-las-mejores-peliculas-de-audios-mp3_rf_184756050_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/da-destino-arrakis-14x07-las-mejores-peliculas-de-audios-mp3_rf_184756050_1.html"
   }
  }
 }
