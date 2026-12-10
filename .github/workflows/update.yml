@@ -37,7 +37,7 @@ jobs:
           git config user.name "podcast-bot"
           git config user.email "podcast-bot@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || (git commit -m "Actualizar datos [skip ci]" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "Actualizar datos [skip ci]" && git pull --rebase -X theirs && git push)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
