@@ -1702,6 +1702,34 @@
    "length": 71504875,
    "image": "https://static-2.ivoox.com/audios/5/b/0/8/5b08ac0091b2cb7fcc8759e9eeed4ee1_XXL.jpg",
    "link": "https://www.ivoox.com/mundo-editorial-la-figura-del-librero-audios-mp3_rf_184400118_1.html"
+  },
+  "https://www.ivoox.com/185208450": {
+   "id": "https://www.ivoox.com/185208450",
+   "title": "ETERNA de Alix E. Harrow – Un Millón de Páginas",
+   "description": "En este podcast se reseña durante unos 13,5 minutos la novela ETERNA, escrita por Alix E. Harrow. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
+   "pubDate": "2026-12-11T11:10:00.000Z",
+   "duration": "13:33",
+   "url": "https://www.ivoox.com/listen_mn_185208450_1.mp3",
+   "type": "audio/mpeg",
+   "length": 13019758,
+   "image": "https://static-1.ivoox.com/audios/c/0/c/d/c0cd589b9cfe1bdf0958173e3e7081d3_XXL.jpg",
+   "link": "https://www.ivoox.com/eterna-alix-e-harrow-un-millon-audios-mp3_rf_185208450_1.html",
+   "verified": true,
+   "hidden": false
+  },
+  "https://www.ivoox.com/185208388": {
+   "id": "https://www.ivoox.com/185208388",
+   "title": "EL EXORCIMO DE MI MEJOR AMIGA de Grady Hendrix – Un Millón de Páginas",
+   "description": "En este podcast se reseña durante unos 8,5 minutos la novela EL EXORCISMO DE MI MEJOR AMIGA, escrita por Grady Hendrix. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
+   "pubDate": "2026-12-11T11:00:15.000Z",
+   "duration": "08:30",
+   "url": "https://www.ivoox.com/listen_mn_185208388_1.mp3",
+   "type": "audio/mpeg",
+   "length": 8173939,
+   "image": "https://static-2.ivoox.com/audios/5/a/c/a/5acaf3678ae53bbdf5be5c60f3996ace_XXL.jpg",
+   "link": "https://www.ivoox.com/exorcimo-de-mi-mejor-amiga-grady-audios-mp3_rf_185208388_1.html",
+   "verified": true,
+   "hidden": false
   }
  }
 }
