@@ -1732,6 +1732,8 @@
    "link": "https://www.ivoox.com/exorcimo-de-mi-mejor-amiga-grady-audios-mp3_rf_185208388_1.html"
   },
   "https://www.ivoox.com/185208709": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185208709",
    "title": "TU UTOPÍA de Bora Chung – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 5,5 minutos la novela TU UTOPÍA, escrita por Bora Chung. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1741,11 +1743,11 @@
    "type": "audio/mpeg",
    "length": 5094834,
    "image": "https://static-2.ivoox.com/audios/1/9/3/c/193c5547d6fd57d1c7784acf2e46e0b1_XXL.jpg",
-   "link": "https://www.ivoox.com/tu-utopia-bora-chung-un-millon-audios-mp3_rf_185208709_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/tu-utopia-bora-chung-un-millon-audios-mp3_rf_185208709_1.html"
   },
   "https://www.ivoox.com/185208623": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185208623",
    "title": "SEÑORES DEL OLIMPO de Javier Negrete – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 11,5 minutos la novela SEÑORES DEL OLIMPO, escrita por Javier Negrete. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1755,9 +1757,7 @@
    "type": "audio/mpeg",
    "length": 11065381,
    "image": "https://static-1.ivoox.com/audios/c/d/d/e/cdde139bc16e8478b7c9fb2b76bb1c3a_XXL.jpg",
-   "link": "https://www.ivoox.com/senores-del-olimpo-javier-negrete-un-audios-mp3_rf_185208623_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/senores-del-olimpo-javier-negrete-un-audios-mp3_rf_185208623_1.html"
   }
  }
 }
