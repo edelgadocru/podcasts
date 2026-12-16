@@ -1760,6 +1760,8 @@
    "link": "https://www.ivoox.com/senores-del-olimpo-javier-negrete-un-audios-mp3_rf_185208623_1.html"
   },
   "https://www.ivoox.com/185378122": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185378122",
    "title": "EL DIOS EN LLAMAS de Rebecca F. Kuang (saga La Guerra de la Amapola 3) – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 17,5 minutos la novela EL DIOS EN LLAMAS, escrita por R. F. Kuang, parte 3 de la saga La Guerra de la Amapola. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1769,11 +1771,11 @@
    "type": "audio/mpeg",
    "length": 16909286,
    "image": "https://static-2.ivoox.com/audios/7/2/2/a/722ad43924a9fadaf6d5e958f810f5aa_XXL.jpg",
-   "link": "https://www.ivoox.com/dios-en-llamas-rebecca-f-kuang-audios-mp3_rf_185378122_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/dios-en-llamas-rebecca-f-kuang-audios-mp3_rf_185378122_1.html"
   },
   "https://www.ivoox.com/185377985": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185377985",
    "title": "LA VOZ DE LAS ESPADAS de Joe Abercrombie (saga La Primera Ley 1) – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 10,5 minutos la novela LA VOZ DE LAS ESPADAS, escrita por Joe Abercrombie, parte 1 de la saga La Primera Ley. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1783,7 +1785,19 @@
    "type": "audio/mpeg",
    "length": 10247853,
    "image": "https://static-1.ivoox.com/audios/a/5/a/8/a5a82dc6af2f16530657e862409bd099_XXL.jpg",
-   "link": "https://www.ivoox.com/voz-de-las-espadas-joe-abercrombie-audios-mp3_rf_185377985_1.html",
+   "link": "https://www.ivoox.com/voz-de-las-espadas-joe-abercrombie-audios-mp3_rf_185377985_1.html"
+  },
+  "https://www.ivoox.com/185393396": {
+   "id": "https://www.ivoox.com/185393396",
+   "title": "Diario de un Podcautor – Escribir el clímax de una novela – Un Millón de Páginas",
+   "description": "En este Diario de Podcautor se reflexiona sobre el modo de afrontar el final o el clímax de una novela. Y es la parte más difícil de todo el proceso de escritura.\n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
+   "pubDate": "2026-12-16T16:00:00.000Z",
+   "duration": "24:03",
+   "url": "https://www.ivoox.com/listen_mn_185393396_1.mp3",
+   "type": "audio/mpeg",
+   "length": 23103023,
+   "image": "https://static-1.ivoox.com/audios/f/4/2/0/f420ed5da51eb280f6142f7274f5ea06_XXL.jpg",
+   "link": "https://www.ivoox.com/diario-podcautor-escribir-climax-audios-mp3_rf_185393396_1.html",
    "verified": true,
    "hidden": false
   }
