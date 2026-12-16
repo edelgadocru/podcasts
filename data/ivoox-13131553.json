@@ -1721,7 +1721,7 @@
    "verified": true,
    "hidden": false,
    "id": "https://www.ivoox.com/185208388",
-   "title": "EL EXORCIMO DE MI MEJOR AMIGA de Grady Hendrix – Un Millón de Páginas",
+   "title": "EL EXORCISMO DE MI MEJOR AMIGA de Grady Hendrix – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 8,5 minutos la novela EL EXORCISMO DE MI MEJOR AMIGA, escrita por Grady Hendrix. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
    "pubDate": "2026-12-11T11:00:15.000Z",
    "duration": "08:30",
@@ -1729,7 +1729,7 @@
    "type": "audio/mpeg",
    "length": 8173939,
    "image": "https://static-2.ivoox.com/audios/5/a/c/a/5acaf3678ae53bbdf5be5c60f3996ace_XXL.jpg",
-   "link": "https://www.ivoox.com/exorcimo-de-mi-mejor-amiga-grady-audios-mp3_rf_185208388_1.html"
+   "link": "https://www.ivoox.com/exorcismo-de-mi-mejor-amiga-grady-audios-mp3_rf_185208388_1.html"
   },
   "https://www.ivoox.com/185208709": {
    "verified": true,
@@ -1758,6 +1758,34 @@
    "length": 11065381,
    "image": "https://static-1.ivoox.com/audios/c/d/d/e/cdde139bc16e8478b7c9fb2b76bb1c3a_XXL.jpg",
    "link": "https://www.ivoox.com/senores-del-olimpo-javier-negrete-un-audios-mp3_rf_185208623_1.html"
+  },
+  "https://www.ivoox.com/185378122": {
+   "id": "https://www.ivoox.com/185378122",
+   "title": "EL DIOS EN LLAMAS de Rebecca F. Kuang (saga La Guerra de la Amapola 3) – Un Millón de Páginas",
+   "description": "En este podcast se reseña durante unos 17,5 minutos la novela EL DIOS EN LLAMAS, escrita por R. F. Kuang, parte 3 de la saga La Guerra de la Amapola. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
+   "pubDate": "2026-12-15T11:40:00.000Z",
+   "duration": "17:36",
+   "url": "https://www.ivoox.com/listen_mn_185378122_1.mp3",
+   "type": "audio/mpeg",
+   "length": 16909286,
+   "image": "https://static-2.ivoox.com/audios/7/2/2/a/722ad43924a9fadaf6d5e958f810f5aa_XXL.jpg",
+   "link": "https://www.ivoox.com/dios-en-llamas-rebecca-f-kuang-audios-mp3_rf_185378122_1.html",
+   "verified": true,
+   "hidden": false
+  },
+  "https://www.ivoox.com/185377985": {
+   "id": "https://www.ivoox.com/185377985",
+   "title": "LA VOZ DE LAS ESPADAS de Joe Abercrombie (saga La Primera Ley 1) – Un Millón de Páginas",
+   "description": "En este podcast se reseña durante unos 10,5 minutos la novela LA VOZ DE LAS ESPADAS, escrita por Joe Abercrombie, parte 1 de la saga La Primera Ley. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
+   "pubDate": "2026-12-15T11:28:57.000Z",
+   "duration": "10:40",
+   "url": "https://www.ivoox.com/listen_mn_185377985_1.mp3",
+   "type": "audio/mpeg",
+   "length": 10247853,
+   "image": "https://static-1.ivoox.com/audios/a/5/a/8/a5a82dc6af2f16530657e862409bd099_XXL.jpg",
+   "link": "https://www.ivoox.com/voz-de-las-espadas-joe-abercrombie-audios-mp3_rf_185377985_1.html",
+   "verified": true,
+   "hidden": false
   }
  }
 }
