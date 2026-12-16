@@ -3390,8 +3390,6 @@
    "link": "https://www.ivoox.com/ck-356-distopia-amenaza-tecnologica-cine-audios-mp3_rf_184318228_1.html"
   },
   "https://www.ivoox.com/184954968": {
-   "verified": true,
-   "hidden": false,
    "id": "https://www.ivoox.com/184954968",
    "title": "CK#357: Navidades en Marvel, DC y otros cómics",
    "description": "¿Cómo se vive la Navidad en el cómic? Esta ha sido una época en la que revistas han aprovechado tan señaladas fechas para la lanzar especiales, desde El Víbora, Spirou, El Jueves, Tío Vivo o Guai han tenido sus correspondientes especiales o han sido recuerrentes en los cómics de Disney de Carl Barks o de Archie.\n\nSi hay una historia navideña por antonomasia es el Cuento de Navidad de Dickens, que ha contado con adaptaciones de autores como Carlos Giménez o José Luis Munuera o protagonizadas por personajes como Batman o los Titanes.\n\nPapá Noel ha sido retratado por autores tan diversos como Grant Morrison o  Dan Mora en Klaus, con su origen medieval y heroico, es el protagonista del manga Sanda, revisado al más puro Rob Liefeld, o ha aparecido en cómics Vertigo como Hellblazer o Fábulas. El habitual tropo del Santa Claus asesino también presente en obras como El Depravado o Santa Klaws. \n\nLos superhéroes de Marvel y DC, de Spiderman a Batman, pasando por Hulka o X-Men, han tenido encuentros con Papá Noel, han pasado las Navidades luchando contra el Dr. Muerte o Dr. Octopus o haciendo de samaritanos. Cómics de autores tan potentes como John Byrne, Frank Miller que reseñamos. Pero si hay un cómic navideño emblemático de DC ese es Paramilitary Christmas de Lobo, un one shot salvaje en el que es contratado para matar a Santa.\n\nY hay muchísimos más cómics con transfondo navideño: estupendos especiales de Hellboy o Spirit, Decepticons redimiéndose, Terminator arrasando la decoración navideña, Dylan Dog juntando berserkers y Santa Claus, Rantanplán celebrando estas fiestas con los Dalton o Mortadelo y Filemón preparando la cena de Nochebuena.\n\nFinalizamos recomendando dos cómics de dos grandes autores que son amigos del programa. Kenny Ruiz con su visión de Star Wars: La senda del sable de luz y David López juntándose con Kelly Sue DeConnick para el sorprendente FML.\n\n¡Feliz Navidad! Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
@@ -3401,7 +3399,9 @@
    "type": "audio/mpeg",
    "length": 153993849,
    "image": "https://static-2.ivoox.com/audios/7/5/5/5/75555afc60302dcf6cc2fa94c40384f6_XXL.jpg",
-   "link": "https://www.ivoox.com/ck-357-navidades-marvel-dc-otros-comics-audios-mp3_rf_184954968_1.html"
+   "link": "https://www.ivoox.com/ck-357-navidades-marvel-dc-otros-comics-audios-mp3_rf_184954968_1.html",
+   "verified": true,
+   "hidden": false
   }
  }
 }
