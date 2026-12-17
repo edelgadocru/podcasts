@@ -6516,13 +6516,13 @@
    "id": "6b23192e9a8bb0e464b1d90c",
    "title": "La Brújula de Radioestadio 16/12/2026",
    "description": "Toda la actualidad política del día con Edu Pidal",
-   "pubDate": "2026-12-16T23:05:18.000Z",
+   "pubDate": "2026-12-16T22:14:00.000Z",
    "duration": "00:19:20",
    "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/17/1019C26A-F385-49A3-B994-A527DE732DD4/1019C26A-F385-49A3-B994-A527DE732DD4.mp3&audioId=6b23192e9a8bb0e464b1d90c&dist=generic",
    "type": "audio/mpeg",
    "length": 18403756,
    "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/26/67C951CF-CCEE-4D1A-830E-BF779F31BDA0/radioestadio-noche-edu-pidal-3000_default.jpg",
-   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-radioestadio/brujula-radioestadio-16122026_202612176b23192e9a8bb0e464b1d90c.html"
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-radioestadio/brujula-radioestadio-16122026_202612166b23192e9a8bb0e464b1d90c.html"
   },
   "6b2317c91c661c0007dba1a3": {
    "id": "6b2317c91c661c0007dba1a3",
@@ -6631,6 +6631,54 @@
    "length": 223560077,
    "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/27/337C330E-1EEC-4E88-9A79-6204213AA956/ocp-marta-garcia-aller-brujula_default.jpg",
    "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-16122026_202612166b231369f004014950e0ae79.html"
+  },
+  "6b243910712fdb0007eba395": {
+   "id": "6b243910712fdb0007eba395",
+   "title": "Monólogo de Marta García: \"Al final Vox va a ser verdad que cada vez es menos antisistema\"",
+   "description": "La directora de La Brújula ha destacado cómo en todas las ocasiones que un partido español ha sufrido un registro a su sede, las formaciones han denunciado que son producto de unos movimientos interesados contra ellas.",
+   "pubDate": "2026-12-17T19:33:36.000Z",
+   "duration": "00:07:49",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/17/452784B2-B838-4B0F-BA51-A66F9B7DEEF3/452784B2-B838-4B0F-BA51-A66F9B7DEEF3.mp3&audioId=6b243910712fdb0007eba395&dist=generic",
+   "type": "audio/mpeg",
+   "length": 7440596,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/31/4E3CBF3C-FE05-45A0-B0B0-52FECECEC82E/monologo-marta-garcia-aller_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/monologo-marta-garcia-aller/monologo-marta-garcia-final-vox-ser-verdad-que-cada-vez-menos-antisistema_202612176b243910712fdb0007eba395.html"
+  },
+  "6b242e749a8bb0e47bb4d90c": {
+   "id": "6b242e749a8bb0e47bb4d90c",
+   "title": "La Brújula del presente: El miedo al cambio permanece",
+   "description": "En La Brújula del Presente, Daniel Gascón repasa con Marta García Aller las cosas que siguen igual a pesar del paso del tiempo. La condena, aún no firme, al exministro Jorge Fernández Díaz por el caso Kitchen le sirve para recordar que la justicia es lenta, que encubrir un delito suele ser peor que el propio delito y que cada bando sigue usando los escándalos para atacar al contrario. Frente al desánimo, el columnista reivindica el ingenio humano, del zaragozano que ha patentado un sistema para tirar la caña perfecta a los vecinos de tres pueblos extremeños que han pedido a Giorgia Meloni que arregle una calzada romana. Por el camino, reflexiona sobre una constante: el miedo al cambio, ya sea a la inteligencia artificial, a la inmigración o a la desaparición de las cañas. Y para terminar, las tradiciones navideñas que nunca fallan.",
+   "pubDate": "2026-12-17T18:48:20.000Z",
+   "duration": "00:08:34",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/17/0E206BEF-27D1-482E-BF6D-2B72F712B101/0E206BEF-27D1-482E-BF6D-2B72F712B101.mp3&audioId=6b242e749a8bb0e47bb4d90c&dist=generic",
+   "type": "audio/mpeg",
+   "length": 8146619,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2021/09/10/57AF65D0-C165-42EA-9ACB-1B7F2B7B3785/default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-presente/brujula-presente-miedo-cambio-permanece_202612176b242e749a8bb0e47bb4d90c.html"
+  },
+  "6b242d8073bfa700078eb37f": {
+   "id": "6b242d8073bfa700078eb37f",
+   "title": "Cómo enseña Alemania el nazismo en las aulas y qué propone cambiar AfD",
+   "description": "En Alemania, el nazismo y el Holocausto son materia obligatoria en los 16 estados federados. Aparecen ya en primaria en asignaturas como ciencias sociales, literatura o ética, y se estudian a fondo entre los 14 y los 16 años y en bachillerato. El país se pone a menudo como ejemplo de cómo mantener viva la memoria de un pasado oscuro, pero ahora el partido Alternativa para Alemania (AfD) plantea por primera vez restarle peso en la educación y destacar episodios más positivos de la historia alemana. Nuestra corresponsal en Berlín, Paola Álvarez, explica a Marta García Aller cómo se enseña hoy este periodo y por qué las nuevas generaciones se sienten cada vez más alejadas de él. Posteriormente, analiza en qué se basa la propuesta de AfD, qué implicaría para los jóvenes, si refleja un sentir extendido entre la población y si sigue existiendo un sentimiento de culpa entre los alemanes.",
+   "pubDate": "2026-12-17T18:44:15.000Z",
+   "duration": "00:06:12",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/17/1A7FDC23-27A9-45C1-8415-2F89F040846F/1A7FDC23-27A9-45C1-8415-2F89F040846F.mp3&audioId=6b242d8073bfa700078eb37f&dist=generic",
+   "type": "audio/mpeg",
+   "length": 5901090,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/12/17/95DD014C-2111-4D85-9629-10DED42BA669/adolf-hitler-imagen-acto-nuremberg-1933_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/corresponsales/como-ensena-alemania-nazismo-aulas-que-propone-cambiar-afd_202612176b242d8073bfa700078eb37f.html"
+  },
+  "6b2427301c661c0007dba4a0": {
+   "id": "6b2427301c661c0007dba4a0",
+   "title": "La portada de Marta García Aller: ¿No quería Vox ser tratado como un partido más? Pues ya tiene su primer registro a su sede",
+   "description": "La directora de La Brújula realiza un repaso de la actualidad de este jueves 17 de diciembre en el que la UDEF ha registrado durante 7 horas la sede nacional del partido dirigido por Santiago Abascal en la calle madrileña de Bambú.",
+   "pubDate": "2026-12-17T18:17:20.000Z",
+   "duration": "00:12:21",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/17/D84447FE-D10D-4256-806A-C93F0F816ADE/D84447FE-D10D-4256-806A-C93F0F816ADE.mp3&audioId=6b2427301c661c0007dba4a0&dist=generic",
+   "type": "audio/mpeg",
+   "length": 11753110,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/31/F8C059C4-4AE6-4327-B162-1ADCDCDAC889/portada-marta-garcia-aller_default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/portada-marta-garcia-aller/portada-marta-garcia-aller-queria-vox-ser-tratado-como-partido-mas-pues-tiene-primer-registro-sede_202612176b2427301c661c0007dba4a0.html"
   }
  }
 }
