@@ -1788,6 +1788,8 @@
    "link": "https://www.ivoox.com/voz-de-las-espadas-joe-abercrombie-audios-mp3_rf_185377985_1.html"
   },
   "https://www.ivoox.com/185393396": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185393396",
    "title": "Diario de un Podcautor – Escribir el clímax de una novela – Un Millón de Páginas",
    "description": "En este Diario de Podcautor se reflexiona sobre el modo de afrontar el final o el clímax de una novela. Y es la parte más difícil de todo el proceso de escritura.\n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1797,9 +1799,7 @@
    "type": "audio/mpeg",
    "length": 23103023,
    "image": "https://static-1.ivoox.com/audios/f/4/2/0/f420ed5da51eb280f6142f7274f5ea06_XXL.jpg",
-   "link": "https://www.ivoox.com/diario-podcautor-escribir-climax-audios-mp3_rf_185393396_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/diario-podcautor-escribir-climax-audios-mp3_rf_185393396_1.html"
   }
  }
 }
