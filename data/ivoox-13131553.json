@@ -1802,6 +1802,8 @@
    "link": "https://www.ivoox.com/diario-podcautor-escribir-climax-audios-mp3_rf_185393396_1.html"
   },
   "https://www.ivoox.com/185545215": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185545215",
    "title": "EL IMPERIO DEL AMANECER de Jay Kristoff (saga El Imperio del Vampiro 3) – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 22 minutos la novela EL IMPERIO DEL AMANECER, escrita por Jay Kristoff, parte 3 de la saga El Imperio del Vampiro. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1811,9 +1813,7 @@
    "type": "audio/mpeg",
    "length": 21257316,
    "image": "https://static-1.ivoox.com/audios/d/a/2/3/da2354743f8a8e4aaa9aa87664a0cb33_XXL.jpg",
-   "link": "https://www.ivoox.com/imperio-del-amanecer-jay-kristoff-saga-audios-mp3_rf_185545215_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/imperio-del-amanecer-jay-kristoff-saga-audios-mp3_rf_185545215_1.html"
   }
  }
 }
