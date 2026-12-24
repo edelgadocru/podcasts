@@ -3580,6 +3580,8 @@
    "link": "https://www.ivoox.com/da-destino-arrakis-14x08-dunesday-audios-mp3_rf_185800620_1.html"
   },
   "https://www.ivoox.com/185833297": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185833297",
    "title": "[DA] Destino Arrakis 14x09: Clint Eastwood",
    "description": "Repasamos la carrera de este mito del Cine que es Clint Eastwood. Ricar, Abraham y Manuel rinden homenaje. Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
@@ -3589,9 +3591,7 @@
    "type": "audio/mpeg",
    "length": 121275097,
    "image": "https://static-2.ivoox.com/audios/5/7/b/8/57b884d0c14f41c36177a7910cca0f6f_XXL.jpg",
-   "link": "https://www.ivoox.com/da-destino-arrakis-14x09-clint-eastwood-audios-mp3_rf_185833297_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/da-destino-arrakis-14x09-clint-eastwood-audios-mp3_rf_185833297_1.html"
   }
  }
 }
