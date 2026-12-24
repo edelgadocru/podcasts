@@ -3569,7 +3569,7 @@
    "verified": true,
    "hidden": false,
    "id": "https://www.ivoox.com/185800620",
-   "title": "[DA] Destino Arrakis 14x08: Dunesday",
+   "title": "[DA] Destino Arrakis 14x08 Dunesday",
    "description": "Comentamos el estreno de Dune parte 3 y Vengadores Doomsday. Tal vez el evento cinematográfico mas importante del año. Ángel, Mario, Abraham y Manuel las han visto y os lo cuentan. Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
    "pubDate": "2026-12-23T09:29:03.000Z",
    "duration": "02:02:40",
@@ -3578,6 +3578,20 @@
    "length": 117772208,
    "image": "https://static-2.ivoox.com/audios/3/2/b/8/32b8f8e711821730b725f72441a829cd_XXL.jpg",
    "link": "https://www.ivoox.com/da-destino-arrakis-14x08-dunesday-audios-mp3_rf_185800620_1.html"
+  },
+  "https://www.ivoox.com/185833297": {
+   "id": "https://www.ivoox.com/185833297",
+   "title": "[DA] Destino Arrakis 14x09: Clint Eastwood",
+   "description": "Repasamos la carrera de este mito del Cine que es Clint Eastwood. Ricar, Abraham y Manuel rinden homenaje. Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
+   "pubDate": "2026-12-24T00:12:01.000Z",
+   "duration": "02:06:19",
+   "url": "https://www.ivoox.com/listen_mn_185833297_1.mp3",
+   "type": "audio/mpeg",
+   "length": 121275097,
+   "image": "https://static-2.ivoox.com/audios/5/7/b/8/57b884d0c14f41c36177a7910cca0f6f_XXL.jpg",
+   "link": "https://www.ivoox.com/da-destino-arrakis-14x09-clint-eastwood-audios-mp3_rf_185833297_1.html",
+   "verified": true,
+   "hidden": false
   }
  }
 }
