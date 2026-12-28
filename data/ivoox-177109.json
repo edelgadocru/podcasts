@@ -3590,10 +3590,12 @@
    "url": "https://www.ivoox.com/listen_mn_185833297_1.mp3",
    "type": "audio/mpeg",
    "length": 121275097,
-   "image": "https://static-2.ivoox.com/audios/5/7/b/8/57b884d0c14f41c36177a7910cca0f6f_XXL.jpg",
+   "image": "https://static-1.ivoox.com/audios/0/c/c/5/0cc5beccda257eb2d27ee4e417b6878b_XXL.jpg",
    "link": "https://www.ivoox.com/da-destino-arrakis-14x09-clint-eastwood-audios-mp3_rf_185833297_1.html"
   },
   "https://www.ivoox.com/185968870": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/185968870",
    "title": "[DA] Destino Arrakis 14x10 Cine quinqui + Partida de rol",
    "description": "El cine quinqui es un género cinematográfico español surgido a finales de los años 70 que retrata la vida de jóvenes de barrios marginales, marcados por la delincuencia, las drogas, la violencia y la falta de oportunidades. En muchas ocasiones con actores sacados del lumpen y las calles, el cine quinqui reflejó como ninguna otra expresión artístca la desigualdad social y la España de la Transición, convirtiéndose en un retrato crudo y directo de una época y de una generación perdida. Manuel, Raúl Martín y Miguel hacen un repaso del género, sus directores y sus títulos más destacados.\nAprovechando la publicación La sombra en las venas, una aventura de rol escrita por él, Miguel dirige a Iratxe, Ángel y Abraham en una historia al más puro estilo quinqui con los MItos de Cthulhu creados por Lovecraft de telón de fondo. Horror cósmico y marginalidad en el Madrid de la heroína, con unos héroes inesperados que se embarcan en la búsqueda de una joven yonqui desaparecida.\nLa aventura La sombra en las venas puede adquirirse en Amazon a través de este enlace:\nhttps://www.amazon.es/sombra-en-las-venas/dp/B0HF4VJD9V?th=1 Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
@@ -3602,10 +3604,8 @@
    "url": "https://www.ivoox.com/listen_mn_185968870_1.mp3",
    "type": "audio/mpeg",
    "length": 470154124,
-   "image": "https://static-1.ivoox.com/audios/e/0/d/1/e0d1ff770504c3bae1f49aac2e9349aa_XXL.jpg",
-   "link": "https://www.ivoox.com/da-destino-arrakis-14x10-cine-quinqui-partida-audios-mp3_rf_185968870_1.html",
-   "verified": true,
-   "hidden": false
+   "image": "https://static-1.ivoox.com/audios/d/c/4/e/dc4eae99630557738908afcd7790894a_XXL.jpg",
+   "link": "https://www.ivoox.com/da-destino-arrakis-14x10-cine-quinqui-partida-audios-mp3_rf_185968870_1.html"
   }
  }
 }
