@@ -7195,6 +7195,30 @@
    "length": 227237020,
    "image": "https://image.ondacero.es/clipping/cmsimages01/2026/08/27/337C330E-1EEC-4E88-9A79-6204213AA956/ocp-marta-garcia-aller-brujula_default.jpg",
    "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-23122026_202612236b2c4de9c9472278f7728a65.html"
+  },
+  "6b3627209a8bb0e4e0d0d90c": {
+   "id": "6b3627209a8bb0e4e0d0d90c",
+   "title": "La Brújula 30/12/2026",
+   "description": "Programa completo de La brújula, con José Miguel Azpiroz.",
+   "pubDate": "2026-12-30T19:00:00.000Z",
+   "duration": "01:29:56",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/31/ED6FA33B-4479-4F78-B86A-11A8D570918A/ED6FA33B-4479-4F78-B86A-11A8D570918A.mp3&audioId=6b3627209a8bb0e4e0d0d90c&dist=generic",
+   "type": "audio/mpeg",
+   "length": 85579500,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2016/09/07/9C2EA33C-6D98-4FD0-980F-232F240983E8/default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-30122026_202612306b3627209a8bb0e4e0d0d90c.html"
+  },
+  "6b362609d170b0e4975850f4": {
+   "id": "6b362609d170b0e4975850f4",
+   "title": "La Brújula 29/12/2026",
+   "description": "Programa completo de La brújula, con José Miguel Azpiroz.",
+   "pubDate": "2026-12-29T05:00:00.000Z",
+   "duration": "01:29:49",
+   "url": "https://triton-vod.ondacero.es/?programa=ATRESMEDIA_LA_BRUJULA_AOD_P&origen=/mp_audios4/2026/12/31/29E92F26-89A9-40AE-80D7-5F3DD69882E0/29E92F26-89A9-40AE-80D7-5F3DD69882E0.mp3&audioId=6b362609d170b0e4975850f4&dist=generic",
+   "type": "audio/mpeg",
+   "length": 85472490,
+   "image": "https://image.ondacero.es/clipping/cmsimages01/2016/09/07/9C2EA33C-6D98-4FD0-980F-232F240983E8/default.jpg",
+   "link": "https://www.ondacero.es/podcast/programas/la-brujula/brujula-29122026_202612296b362609d170b0e4975850f4.html"
   }
  }
 }
