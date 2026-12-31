@@ -3569,7 +3569,7 @@
    "verified": true,
    "hidden": false,
    "id": "https://www.ivoox.com/185800620",
-   "title": "[DA] Destino Arrakis 14x08 Dunesday",
+   "title": "[DA] Destino Arrakis 14x08 Dunesday: Dune parte 3 y Doomsday",
    "description": "Comentamos el estreno de Dune parte 3 y Vengadores Doomsday. Tal vez el evento cinematográfico mas importante del año. Ángel, Mario, Abraham y Manuel las han visto y os lo cuentan. Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
    "pubDate": "2026-12-23T09:29:03.000Z",
    "duration": "02:02:40",
@@ -3577,7 +3577,7 @@
    "type": "audio/mpeg",
    "length": 117772208,
    "image": "https://static-2.ivoox.com/audios/3/2/b/8/32b8f8e711821730b725f72441a829cd_XXL.jpg",
-   "link": "https://www.ivoox.com/da-destino-arrakis-14x08-dunesday-audios-mp3_rf_185800620_1.html"
+   "link": "https://www.ivoox.com/da-destino-arrakis-14x08-dunesday-dune-parte-3-audios-mp3_rf_185800620_1.html"
   },
   "https://www.ivoox.com/185833297": {
    "verified": true,
@@ -3608,8 +3608,10 @@
    "link": "https://www.ivoox.com/da-destino-arrakis-14x10-cine-quinqui-partida-audios-mp3_rf_185968870_1.html"
   },
   "https://www.ivoox.com/186119819": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/186119819",
-   "title": "[DA] Destino Arrakis 14x10: Resumen 2026",
+   "title": "[DA] Destino Arrakis 14x11: Resumen 2026",
    "description": "Damos un repaso a 2026 en su faceta de cine y televisión. Ricar, Albert PR17, Miguel Ángel, Abraham y Manuel os lo cuentan. Escucha el episodio completo en la app de iVoox, o descubre todo el catálogo de iVoox Originals",
    "pubDate": "2026-12-31T07:47:46.000Z",
    "duration": "03:13:53",
@@ -3617,9 +3619,7 @@
    "type": "audio/mpeg",
    "length": 186129103,
    "image": "https://static-2.ivoox.com/audios/1/f/9/9/1f99ea850054a5f2545e45fd64547f96_XXL.jpg",
-   "link": "https://www.ivoox.com/da-destino-arrakis-14x10-resumen-2026-audios-mp3_rf_186119819_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/da-destino-arrakis-14x11-resumen-2026-audios-mp3_rf_186119819_1.html"
   }
  }
 }
