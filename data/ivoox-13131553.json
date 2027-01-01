@@ -1816,6 +1816,8 @@
    "link": "https://www.ivoox.com/imperio-del-amanecer-jay-kristoff-saga-audios-mp3_rf_185545215_1.html"
   },
   "https://www.ivoox.com/186172583": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/186172583",
    "title": "La Contra-Reseña – REY DOLOR de Joe Hill – Un Millón de Páginas",
    "description": "En este podcast se hará una Contra-Reseña de unos 22 minutos la novela REY DOLOR, escrita por Joe Hill, que ya tuvo su correspondiente reseña, pero ahora, de la mano de otro miembro del equipo, tendrá una nueva reseña muy distinta de la anterior. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1825,11 +1827,11 @@
    "type": "audio/mpeg",
    "length": 21333384,
    "image": "https://static-1.ivoox.com/audios/0/c/f/8/0cf895a8221a1a1ac8c10115ac29d433_XXL.jpg",
-   "link": "https://www.ivoox.com/contra-resena-rey-dolor-joe-hill-audios-mp3_rf_186172583_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/contra-resena-rey-dolor-joe-hill-audios-mp3_rf_186172583_1.html"
   },
   "https://www.ivoox.com/186172549": {
+   "verified": true,
+   "hidden": false,
    "id": "https://www.ivoox.com/186172549",
    "title": "LOS FUEGOS DE DICIEMBRE de Brandon Sanderson – Un Millón de Páginas",
    "description": "En este podcast se reseña durante unos 15 minutos la novela LOS FUEGOS DE DICIEMBRE, escrita por Brandon Sanderson. Como siempre, sin spoilers. \n\nEsto es Un Millón de Páginas, el podcast literario honesto e independiente que no se casa con nadie.",
@@ -1839,9 +1841,7 @@
    "type": "audio/mpeg",
    "length": 14299549,
    "image": "https://static-1.ivoox.com/audios/0/7/1/c/071c25cc609462da4e6df2164e464aae_XXL.jpg",
-   "link": "https://www.ivoox.com/fuegos-de-diciembre-brandon-sanderson-audios-mp3_rf_186172549_1.html",
-   "verified": true,
-   "hidden": false
+   "link": "https://www.ivoox.com/fuegos-de-diciembre-brandon-sanderson-audios-mp3_rf_186172549_1.html"
   }
  }
 }
